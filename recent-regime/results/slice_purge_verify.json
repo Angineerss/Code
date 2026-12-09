@@ -1,0 +1,72 @@
+{
+  "run_root": "C:\\Users\\USER\\Projects\\code\\data\\runs\\learning_dollar_lb1_2017-08-17_2024-12-31",
+  "calendar": {
+    "warmup": [
+      "2023-08-01",
+      "2024-01-31"
+    ],
+    "is": [
+      "2024-02-01",
+      "2026-01-31"
+    ],
+    "oos": [
+      "2026-02-01",
+      "2026-08-13"
+    ]
+  },
+  "coverage": {
+    "requested": [
+      "2023-08-01",
+      "2026-01-31"
+    ],
+    "n_present_days": 519,
+    "n_missing_days": 396,
+    "missing_preview": [
+      "2025-01-01",
+      "2025-01-02",
+      "2025-01-03",
+      "2025-01-04",
+      "2025-01-05",
+      "2025-01-06",
+      "2025-01-07",
+      "2025-01-08",
+      "... +388 more"
+    ],
+    "first_present": "2023-08-01",
+    "last_present": "2024-12-31",
+    "n_bars": 260593,
+    "n_warmup_days": 184,
+    "n_is_days": 335,
+    "is_full_requested": false,
+    "is_full_is": false,
+    "oos_files_seen": [],
+    "production_lock_ok": false
+  },
+  "n_events": 260593,
+  "n_labeled": 260573,
+  "n_dropped_horizon": 20,
+  "n_meta_after_boundary": 171056,
+  "y_meta_rate": 0.5065767935646805,
+  "cv_method": "cpcv",
+  "n_cpcv_groups": 6,
+  "n_cpcv_test_groups": 2,
+  "expected_paths": 15,
+  "n_paths": 15,
+  "purge_overlap_violations": [],
+  "vertical_bars": 20,
+  "pt": 1.0,
+  "sl": 1.0,
+  "purge_bars": 20,
+  "embargo_bars": 20,
+  "seconds_per_bar": 117.969,
+  "purge_seconds": 2359,
+  "embargo_seconds": 2359,
+  "oos_touched": false,
+  "oos_files_not_loaded": [],
+  "checks": {
+    "cpcv_path_count_15": true,
+    "no_train_test_overlap": true,
+    "meta_is_only": true,
+    "no_oos_samples": true
+  }
+}
