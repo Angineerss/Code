@@ -125,4 +125,4 @@ python scripts/compare_pt_sl_tau.py
 
 `AFML_LONG_ROOT` / `AFML_LONG_RUN_ROOT`
 
-기본값: `../code/data/runs/learning_dollar_lb1_2017-08-17_2024-12-31`
+기본값: `../long-period/data/runs/learning_dollar_lb1_2017-08-17_2024-12-31`

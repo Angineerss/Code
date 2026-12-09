@@ -12,9 +12,12 @@ def long_project_root() -> Path:
     env = os.environ.get("AFML_LONG_ROOT")
     if env:
         return Path(env)
-    sibling = Path(__file__).resolve().parents[1].parent / "code"
-    if sibling.exists():
-        return sibling
+    parent = Path(__file__).resolve().parents[1].parent
+    # Same repo after the merge: ../long-period. Older layout: ../code.
+    for name in ("long-period", "code"):
+        sibling = parent / name
+        if sibling.exists():
+            return sibling
     return Path(r"C:\Users\USER\Projects\code")
 
 
